@@ -64,4 +64,4 @@ python3 main.py
 pytest -v
 ```
 
-(테스트 ○개. 무엇을 막는 테스트인지는 `test_project.py` 의 함수 이름을 보세요.)
+(테스트 10개. 무엇을 막는 테스트인지는 `test_project.py` 의 함수 이름을 보세요.)
